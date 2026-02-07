@@ -1,0 +1,13 @@
+.num{
+  width: 25%;
+  height: 90%;
+  border: 1px solid black;
+  margin: 3px;
+display: flex;
+align-items: center;
+justify-content: center;
+}
+.num span {
+  font-size: 40px;
+  font-weight: 700px;
+}

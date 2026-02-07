@@ -1,0 +1,10 @@
+.inner-container{
+   width: 60%;
+  height: 70%;
+ border: 1px solid lightblue;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+
+}
